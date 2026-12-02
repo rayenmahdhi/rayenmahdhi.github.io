@@ -202,7 +202,7 @@
 <div id="lb"><img alt=""></div>
 
 <script>
-const covers=[["au-bord-de-leau","Au bord de l'eau"],["detni","Detni"],["lessons-learnt","Lessons Learnt X2"],["apollo","Apollo"],["takrouri-version","Takrouri's Version"],["devils-daughter","The Devil's Daughter"],["business-never-personal","Business Never Personal"],["calligraphie","Lettrage arabe"],["chrome","Lettrage chrome"],["outcamp-deluxe","Outcamp Deluxe"],["maybe-next-time","Maybe Next Time"],["tabi3a","Tabi3a"]];
+const covers=[["au-bord-de-leau","Au bord de l'eau"],["detni","Detni"],["lessons-learnt","Lessons Learnt X2"],["takrouri-version","Takrouri's Version"],["devils-daughter","The Devil's Daughter"],["business-never-personal","Business Never Personal"],["chrome","Lettrage chrome"],["outcamp-deluxe","Outcamp Deluxe"],["maybe-next-time","Maybe Next Time"],["tabi3a","Tabi3a"]];
 document.getElementById('cv').innerHTML=covers.map(([f,t])=>`<figure><div class="z" data-f="img/${f}.webp"><img src="t/${f}.webp" alt="${t}" loading="lazy"></div><figcaption>${t}</figcaption></figure>`).join('');
 const lb=document.getElementById('lb'),li=lb.querySelector('img');
 document.addEventListener('click',e=>{const z=e.target.closest('.z');if(z){li.src=z.dataset.f;lb.classList.add('on');return}if(e.target.closest('#lb'))lb.classList.remove('on')});
